@@ -13,5 +13,4 @@ class Solution:
         if minl != float('inf'):
             return minl
         return 0
-
             
